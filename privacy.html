@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How Personal rclone Drive accesses Google Drive data and how the account owner can revoke access and remove local copies.">
+  <title>Privacy policy · Personal rclone Drive</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header><a class="brand" href="index.html">Personal rclone Drive</a><nav aria-label="Site navigation"><a href="index.html">Home <span lang="zh-CN">首页</span></a><a aria-current="page" href="privacy.html">Privacy <span lang="zh-CN">隐私</span></a><a href="terms.html">Terms <span lang="zh-CN">条款</span></a></nav></header>
+  <main id="content">
+    <p class="languages"><a href="#en" lang="en">English</a> · <a href="#zh" lang="zh-CN">简体中文</a></p>
+    <section id="en" lang="en">
+      <h1>Privacy policy</h1>
+      <p>This policy applies to Personal rclone Drive, the owner’s desktop integration for Google Drive.</p>
+      <h2>Access and use</h2>
+      <p>When the owner grants the Google Drive scope, rclone requests file and folder names, identifiers, file contents, and storage quota from Google as needed. It uses them to display folders and available space, open files, and carry out changes made through the mount. Authorization is handled by Google. Access and refresh tokens allow the desktop client to connect again.</p>
+      <h2>Storage and sharing</h2>
+      <p>File operations run between the owner’s computer and Google Drive. rclone stores its configuration and OAuth tokens on the computer. Files read or written through the mount may have a local cached copy. Cloud files are retained in the owner’s Google account until removed under Google Drive’s retention rules.</p>
+      <p>This static information site does not receive Drive files or OAuth tokens. The site host may process ordinary web requests when someone visits these pages. The developer does not sell Google user data or use it for advertising or model training. Use and transfer of information received from Google APIs follow the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including its Limited Use requirements.</p>
+      <h2>Revoke access and remove data</h2>
+      <p>To revoke access, remove Personal rclone Drive under <a href="https://myaccount.google.com/connections">Google Account connections</a>. To remove local data, finish pending uploads, unmount the drive, remove its connection from the rclone configuration, and remove the associated cached files and any saved credential copies. Cloud files can be deleted in Google Drive, including from its trash when permanent deletion is intended. Revoking authorization by itself leaves stored files in place.</p>
+      <p>For developer contact information, see the profile linked below. Keep credentials and personal files private.</p></section>
+    <section id="zh" lang="zh-CN">
+      <h2>隐私政策</h2>
+      <p>本政策适用于 Personal rclone Drive，即开发者在个人电脑上使用的 Google 云端硬盘集成。</p>
+      <h3>数据访问与用途</h3>
+      <p>账号所有者授予 Google 云盘权限后，rclone 按需获取文件和文件夹的名称、标识符、文件内容以及账号存储配额，用于显示目录和可用空间、打开文件，并执行用户在挂载盘中进行的操作。授权由 Google 处理。桌面客户端使用访问令牌和刷新令牌再次连接云盘。</p>
+      <h3>存储与共享</h3>
+      <p>文件读写发生在个人电脑与 Google 云端硬盘之间。rclone 在电脑上保存配置和 OAuth 令牌。通过挂载盘读写的文件可能留有本地缓存。云端文件保存在账号中，直至根据 Google 云盘的保留规则被移除。</p>
+      <p>本静态说明网站不接收云盘文件或 OAuth 令牌。托管服务可能处理访问这些网页时产生的普通网页请求。开发者不会出售 Google 用户数据，也不会将其用于广告或模型训练。通过 Google API 获得的信息，其使用和传输遵守 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API 服务用户数据政策</a>，包括其中的“有限使用”要求。</p>
+      <h3>撤销访问和删除数据</h3>
+      <p>如需撤销权限，可前往 <a href="https://myaccount.google.com/connections">Google 账号第三方连接</a>并移除 Personal rclone Drive。清理本地数据前，请先等待上传完成，再卸载挂载盘，移除 rclone 中对应的连接，并清理相关缓存和保存的凭据副本。云端文件可在 Google 云盘中删除，如需永久删除，再从回收站移除。单独撤销授权会保留已经存储的文件。</p>
+      <p>开发者联系方式见页尾的个人主页。请妥善保管凭据和个人文件。</p></section>
+  </main>
+  <footer><a href="https://github.com/dusk2999">Developer profile · <span lang="zh-CN">开发者主页</span></a></footer>
+</body>
+</html>
